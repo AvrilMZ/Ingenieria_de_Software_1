@@ -1,2 +1,42 @@
-# Ingenieria_de_Software_1
-TA046 - Curso Montaldo 2026|2C
+# Ingeniería de Software 1 - Curso Montaldo 
+Cursada el segundo cuatrimestre de 2026.
+
+### Temario
+- Entendimiento del problema y Product Discovery
+    - Output vs. Outcome
+    - Pitch
+- Diseño y calidad del código
+    - Diseño de código
+    - Clean Code
+        - Nombres significativos
+        - Funciones
+        - Comentarios
+    - Refactoring
+- Principios SOLID
+    - SRP, OCP, LSP, ISP, DIP
+- Desarrollo ágil
+    - Manifiesto Ágil y Corazón de la Agilidad
+    - Scrum, XP y Kanban
+    - Estimaciones y Planning
+    - Daily
+    - Sprint Review y Retrospectivas
+    - Historias de usuario
+- UML
+- Arquitectura de software
+    - Atributos de calidad
+    - Modelo de vistas 4+1 de Kruchten
+    - Documentación de arquitectura
+    - Patrones de arquitectura
+- APIs e integración
+    - API REST
+    - Interoperabilidad
+    - Automatización y n8n
+- Patrones de diseño
+    - Builder
+    - Strategy
+    - State
+    - Composite
+    - Interpreter
+    - Visitor
+    - Observer
+- Patrones de arquitectura empresarial (PEAA)
